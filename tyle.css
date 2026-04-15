@@ -1,0 +1,304 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #17367f;
+    color: rgb(10, 10, 10);
+    }
+    
+    /* LOGIN */
+    #loginScreen {
+    text-align: center;
+    margin-top: 100px;
+    }
+    
+    #loginScreen input {
+    padding: 10px;
+    }
+    
+    #loginScreen button {
+    padding: 10px;
+    background: red;
+    color: rgb(0, 0, 0);
+    border: none;
+    }
+    
+    /* LAYOUT */
+    #chatScreen {
+    display: flex;
+    height: 100vh;
+    }
+    
+    /* SIDEBAR */
+    .sidebar {
+    width: 220px;
+    background: #020617;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    }
+    
+    .sidebar h2 {
+    color: red;
+    text-align: center;
+    }
+    
+    .sidebar input {
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    border: none;
+    }
+    
+    .sidebar button {
+    background: #1e3a8a;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 8px;
+    margin: 3px 0;
+    cursor: pointer;
+    border-radius: 5px;
+    text-align: left;
+    }
+    
+    .sidebar button:hover {
+    background: red;
+    }
+    
+    /* CHAT */
+    .chat-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    }
+    
+    .chat-header {
+    background: #020617;
+    padding: 10px;
+    border-bottom: 1px solid #1e293b;
+    }
+    
+    #chatBox {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    }
+    
+    /* MENSAGENS */
+    .message {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    max-width: 60%;
+    }
+    
+    .me {
+    background: #1e3a8a;
+    margin-left: auto;
+    }
+    
+    .other {
+    background: #1f2937;
+    margin-right: auto;
+    }
+    
+    /* INPUT */
+    .input-area {
+    display: flex;
+    padding: 10px;
+    background: #020617;
+    }
+    
+    .input-area input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    }
+    
+    .input-area button {
+    margin-left: 10px;
+    background: red;
+    border: none;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    }
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+  
+  /* BASE */
+  body {
+  font-family: Arial, sans-serif;
+  background: #0a0f1c; /* azul bem escuro */
+  color: rgb(0, 0, 0);
+  }
+  
+  /* LOGIN */
+  #loginScreen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  }
+  
+  #loginScreen h2 {
+  color: #e63946; /* vermelho médio */
+  margin-bottom: 20px;
+  }
+  
+  #loginScreen input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 10px;
+  width: 200px;
+  }
+  
+  #loginScreen button {
+  padding: 12px;
+  width: 200px;
+  background: #e63946;
+  border: none;
+  color: rgb(0, 0, 0);
+  border-radius: 8px;
+  cursor: pointer;
+  }
+  
+  #loginScreen button:hover {
+  background: #c1121f;
+  }
+  
+  /* LAYOUT */
+  #chatScreen {
+  display: flex;
+  height: 100vh;
+  }
+  
+  /* SIDEBAR */
+  .sidebar {
+  width: 240px;
+  background: #020617; /* preto */
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  }
+  
+  .sidebar h2 {
+  color: #e63946;
+  text-align: center;
+  margin-bottom: 15px;
+  }
+  
+  /* INPUT SIDEBAR */
+  .sidebar input {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 5px;
+  }
+  
+  /* BOTÕES SIDEBAR */
+  .sidebar button {
+  background: #1d3557; /* azul marinho */
+  color: white;
+  border: none;
+  padding: 8px;
+  margin: 4px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  }
+  
+  .sidebar button:hover {
+  background: #e63946; /* vermelho */
+  }
+  
+  /* CHAT AREA */
+  .chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  }
+  
+  /* HEADER */
+  .chat-header {
+  background: #020617;
+  padding: 12px;
+  border-bottom: 1px solid #1d3557;
+  }
+  
+  /* CHAT BOX */
+  #chatBox {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  }
+  
+  /* MENSAGENS */
+  .message {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 60%;
+  font-size: 14px;
+  }
+  
+  /* SUA MENSAGEM */
+  .me {
+  background: #1d3557;
+  margin-left: auto;
+  border-bottom-right-radius: 0;
+  }
+  
+  /* OUTROS */
+  .other {
+  background: #111827;
+  margin-right: auto;
+  border-bottom-left-radius: 0;
+  }
+  
+  /* INPUT AREA */
+  .input-area {
+  display: flex;
+  padding: 10px;
+  background: #020617;
+  border-top: 1px solid #1d3557;
+  }
+  
+  .input-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  }
+  
+  .input-area button {
+  margin-left: 10px;
+  background: #e63946;
+  border: none;
+  color: rgb(10, 10, 10);
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  }
+  
+  .input-area button:hover {
+  background: #c1121f;
+  }
+  
+  /* SCROLL BONITO */
+  #chatBox::-webkit-scrollbar {
+  width: 6px;
+  }
+  
+  #chatBox::-webkit-scrollbar-thumb {
+  background: #1d3557;
+  border-radius: 10px;
+  }
+      
